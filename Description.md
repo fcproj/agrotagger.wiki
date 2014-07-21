@@ -1,4 +1,4 @@
-# PURPOSE (v3.5):
+## PURPOSE (v3.5):
 The purpose of this application is to index some documents with the English Agrovoc Thesaurus. 
 Starting from a list of URLs of TXT, HTML or PDF documents, the application generates an RDF file (NTRIPLES, DOC_URL dct:subject AGROV_URI). 
 The application is composed of three Java sub-applications that need to be executed sequentially.
@@ -6,7 +6,7 @@ The output of the application is a ZIP file, stored in the output location defin
 
 ***
 
-# APPLICATIONS:
+## APPLICATIONS:
 
 The package org.fao.oekc.autotagger.main contains the three main applications you can use to automatic tag documents. These applications should be exectuted sequentially, since the output of one application is needed as input of another one. At the end of this guide, an example of usage is provided.
 
@@ -29,7 +29,7 @@ The package org.fao.oekc.autotagger.main contains the three main applications yo
 
 ***
 
-# DIRECTORIES:
+## DIRECTORIES:
 
 Mandatory:
 - data/stopwords: to use MAUI
@@ -43,13 +43,13 @@ Optional:
 
 ***
 
-# EXAMPLE OF USAGE:
+## EXAMPLE OF USAGE:
 
-- java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt.0 data/documents nutchOutput
+- _java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt.0 data/documents nutchOutput_
 {Downloads PDF, HTML, TXT files and convert them to TXT in the directory data/documents. Produces a mapping file DOC_URL=DOC_NAME}
 
-- java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys
+- _java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys_
 {Creates .key files but needs txt files downloaded by the previous application in the directory data/documents/docKeys}
 
-- java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt.0 data/documents rdfnt
+- _java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt.0 data/documents rdfnt_
 {Produce the output, an RDF N3 file in the output directory (in the example data/documents)}

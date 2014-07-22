@@ -1,4 +1,4 @@
-## PURPOSE (v3.5):
+## PURPOSE:
 The purpose of this application is to index some documents with the English Agrovoc Thesaurus. 
 Starting from a list of URLs of TXT, HTML or PDF documents, the application generates an RDF file (NTRIPLES, DOC_URL dct:subject AGROV_URI). 
 The application is composed of three Java sub-applications that need to be executed sequentially.

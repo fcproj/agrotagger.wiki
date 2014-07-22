@@ -8,11 +8,11 @@ The package _org.fao.oekc.autotagger.main_ contains the three main applications 
 
 - **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles **application (step 2), where there are downloaded files.
 
-- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey **and generates an output file, which is a zip file of NTRIPLES RDF files. The application requires 3 command line parameters:
+- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a zip file of NTRIPLES RDF files. The application requires 3 command line parameters:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_), the same as **DownloadFiles **(step 1)
-	2. the output directory without the ending slash, the same as **DownloadFiles **(step 2)
+	2. the output directory without the ending slash, the same as **DownloadFiles** (step 2)
 	3. the output format: currently, only "rdfnt"is supported. In the future it will support also txt mode.  
-  It is important to run this application after the **DownloadFiles **ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the .key files produced by MAUI in the application MauiAutoTaggerKey.  
+  It is important to run this application after the **DownloadFiles** ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the .key files produced by MAUI in the application MauiAutoTaggerKey.  
   The output mode "rdfnt" creates NTRIPLES: the predicate is _dcterms:subject_, the subject is the document UTL, the object is an AGROVOC URI. Currently, an output file can contain only 100.000 triples: more triples will cause more output files, zipped in a single file.  
   At the end, the output directory contains only the output zip file, and all temporary files (downloaded files, .key, _mapping) are deleted.
 

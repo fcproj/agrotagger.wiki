@@ -8,14 +8,15 @@ The package _org.fao.oekc.autotagger.main_ contains the three main applications 
 
 - **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles** application (step 2), where there are downloaded files.
 
-- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a zip file of NTRIPLES RDF files. The application requires 3 mandatory command line parameters and one optional parameter:
+- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a _tar.gz_ file of NTRIPLES RDF files. The application requires 3 mandatory command line parameters and one optional parameter:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_), the same as **DownloadFiles** (step 1)
 	2. the output directory without the ending slash, the same as **DownloadFiles** (step 2)
-	3. the output format: currently, only "rdfnt"is supported. In the future it will support also txt mode.  
-	4. (optional) the name of the output file. If this parameter is not express, the system will generate a timestamp as filename. The given filename must be the name of the file, and not the path. It may include the extension _tar.gz_ or not: if the extension is not give, the system will add _.tar.gz_ to the filename.
-  It is important to run this application after the **DownloadFiles** ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the .key files produced by MAUI in the application MauiAutoTaggerKey.  
-  The output mode "rdfnt" creates NTRIPLES: the predicate is _dcterms:subject_, the subject is the document UTL, the object is an AGROVOC URI. Currently, an output file can contain only 100.000 triples: more triples will cause more output files, zipped in a single file.  
-  At the end, the output directory contains only the output zip file, and all temporary files (downloaded files, .key, _mapping) are deleted.
+	3. the output format: currently, only "rdfnt" is supported. In the future it will support also txt mode.  
+	4. (optional) the name of the output file. If this parameter is not express, the system will generate a timestamp as filename. The given filename must be the name of the file, and not the path. It may include the extension _tar.gz_ or not: if the extension is not give, the system will add _.tar.gz_ to the filename.  
+
+It is important to run this application after the **DownloadFiles** ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the .key files produced by MAUI in the application MauiAutoTaggerKey.  
+  The output mode "rdfnt" creates NTRIPLES: the predicate is _dcterms:subject_, the subject is the document URL, the object is an AGROVOC URI. Currently, an output file can contain only 100.000 triples: more triples will cause more output files, gzipped in a single file.  
+  At the end, the output directory contains only the output _tar.gz_ file, and all temporary files (downloaded files, .key, _mapping) are deleted.
 
 
 ***
@@ -43,3 +44,11 @@ Optional:
 
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
 {Produce the output, an RDF N3 file in the output directory (in the example data/documents)}
+
+## EXAMPLE OF DIFFERENT USAGES OF **ProduceMappingTable **:  
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput`  
+{the system adds the extension _.tar.gz_}
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput.tar.gz`
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt`  
+{the output file name is a timestamp}
+

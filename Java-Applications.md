@@ -45,7 +45,7 @@ Optional:
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
 {Produce the output, an RDF N3 file in the output directory (in the example data/documents)}
 
-## EXAMPLE OF DIFFERENT USAGES OF **ProduceMappingTable **:  
+### EXAMPLE OF DIFFERENT USAGES OF ProduceMappingTable:  
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput`  
 {the system adds the extension _.tar.gz_}
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput.tar.gz`

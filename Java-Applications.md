@@ -3,15 +3,16 @@ The package _org.fao.oekc.autotagger.main_ contains the three main applications 
 - **DownloadFiles**: Starting from a text file containing the list of files to be downloaded (NewLine separator), downloads these files in a specific directory and converts the file to TXT (supported files: PDF, TXT, HTML). 
   The constructor requires 3 parameters:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_)
-	2. the output directory without the ending slash (e.g. _data/documents_). The output directory will contain the output zip file. The application checks if this directory exists: if not, it creates the directory; if yes, it does NOT delete the content. This directory is alse used as temporary container for downloaded files and RDF generation. But, after the execution of **ProduceMappingTable**, only output zip files will be there.
+	2. the output directory without the ending slash (e.g. _data/documents_). The output directory will contain the output _tar.gz_ file. The application checks if this directory exists: if not, it creates the directory; if yes, it does NOT delete the content. This directory is alse used as temporary container for downloaded files and RDF generation. But, after the execution of **ProduceMappingTable**, only output _tar.gz_ files will be there.
 	3. the download mode; the mode "listURL" means that the source file contains a list of URLs, one per line; the mode "nutchOutput" means that the source file is the output file of a Nutch Crawler (you can see the two samples in _data/sources_). The application generates a mapping file _DOC_URL=DOC_NAME_, located in the same directory of the input text file (param. 1), with the same name and a suffix "_mapping". This file will be deleted after the execution of ProduceMappingTable.
 
 - **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles** application (step 2), where there are downloaded files.
 
-- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a zip file of NTRIPLES RDF files. The application requires 3 command line parameters:
+- **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a zip file of NTRIPLES RDF files. The application requires 3 mandatory command line parameters and one optional parameter:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_), the same as **DownloadFiles** (step 1)
 	2. the output directory without the ending slash, the same as **DownloadFiles** (step 2)
 	3. the output format: currently, only "rdfnt"is supported. In the future it will support also txt mode.  
+	4. (optional) the name of the output file. If this parameter is not express, the system will generate a timestamp as filename. The given filename must be the name of the file, and not the path. It may include the extension _tar.gz_ or not: if the extension is not give, the system will add _.tar.gz_ to the filename.
   It is important to run this application after the **DownloadFiles** ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the .key files produced by MAUI in the application MauiAutoTaggerKey.  
   The output mode "rdfnt" creates NTRIPLES: the predicate is _dcterms:subject_, the subject is the document UTL, the object is an AGROVOC URI. Currently, an output file can contain only 100.000 triples: more triples will cause more output files, zipped in a single file.  
   At the end, the output directory contains only the output zip file, and all temporary files (downloaded files, .key, _mapping) are deleted.
@@ -27,7 +28,6 @@ Mandatory:
 - fao780 : MAUI model trained by 780 FAO bibliographic documents
 
 Optional:
-- data/documents: it can be used as output file by the user, but other directories can be specified
 - data/sources: files with URLs list and mapping files URLs->downloaded files names (two samples are provided)
 - data/test: for testing purposes (can be removed)
 
@@ -35,11 +35,11 @@ Optional:
 
 ## EXAMPLE OF USAGE:
 
-- `java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt.0 data/documents nutchOutput`  
+- `java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt data/documents nutchOutput`  
 {Downloads PDF, HTML, TXT files and convert them to TXT in the directory data/documents. Produces a mapping file DOC_URL=DOC_NAME}
 
 - `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys`  
 {Creates .key files but needs txt files downloaded by the previous application in the directory data/documents/docKeys}
 
-- `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt.0 data/documents rdfnt`  
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
 {Produce the output, an RDF N3 file in the output directory (in the example data/documents)}

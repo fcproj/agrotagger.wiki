@@ -1,3 +1,5 @@
+**Requirements**: the application needs at least Java 7 to work properly.  
+  
 The package _org.fao.oekc.autotagger.main_ contains the three main applications you can use to automatic tag documents. These applications should be exectuted sequentially, since the output of one application is needed as input of another one. At the end of this guide, an example of usage is provided.
 
 - **DownloadFiles**: Starting from a text file containing the list of files to be downloaded (NewLine separator), downloads these files in a specific directory and converts the file to TXT (supported files: PDF, TXT, HTML). 

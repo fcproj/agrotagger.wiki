@@ -2,13 +2,11 @@
   
 The package _org.fao.oekc.autotagger.main_ contains the three main applications you can use to automatic tag documents. These applications should be exectuted sequentially, since the output of one application is needed as input of another one. At the end of this guide, an example of usage is provided.
 
-- **DownloadFiles**: Starting from a text file containing the list of files to be downloaded (NewLine separator), downloads these files in a specific directory and converts the file to TXT (supported files: PDF, TXT, HTML). 
+- **DownloadFiles**: Starting from a text file containing the list of files to be downloaded (NewLine separator), downloads these files in a specific directory and converts the file to TXT (supported files: PDF, TXT, HTML). From v1.2 files are downloaded by multiple Java threads (parallelization).
   The constructor requires 3 parameters:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_)
 	2. the output directory without the ending slash (e.g. _data/documents_). The output directory will contain the output _tar.gz_ file. The application checks if this directory exists: if not, it creates the directory; if yes, it does NOT delete the content. This directory is alse used as temporary container for downloaded files and RDF generation. But, after the execution of **ProduceMappingTable**, only output _tar.gz_ files will be there.
 	3. the download mode; the mode "listURL" means that the source file contains a list of URLs, one per line; the mode "nutchOutput" means that the source file is the output file of a Nutch Crawler (you can see the two samples in _data/sources_). The application generates a mapping file _DOC_URL=DOC_NAME_, located in the same directory of the input text file (param. 1), with the same name and a suffix "_mapping". This file will be deleted after the execution of ProduceMappingTable.  
-  
-From v1.2 files are downloaded by multiple Java threads (parallelization).
 
 - **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles** application (step 2), where there are downloaded files.
 

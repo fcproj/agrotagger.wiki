@@ -38,21 +38,21 @@ Optional:
 
 ## EXAMPLE OF USAGE:
 
-- `java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt data/documents nutchOutput`  
-{Downloads PDF, HTML, TXT files and convert them to TXT in the directory data/documents. Produces a mapping file DOC_URL=DOC_NAME}
+- `java org.fao.oekc.autotagger.main.DownloadFiles data/sources/crawler_result.txt data/documents nutchOutput`
+	Downloads PDF, HTML, TXT files and convert them to TXT in the directory data/documents. Produces a mapping file DOC_URL=DOC_NAME.  
 
-- `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys`  
-{Creates .key files but needs txt files downloaded by the previous application in the directory data/documents/docKeys}
+- `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys`
+	Creates .key files but needs txt files downloaded by the previous application in the directory data/documents/docKeys.  
 
-- `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
-{Produce the output, an RDF N3 file in the output directory (in the example data/documents)}
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`
+	Produce the output, an RDF N3 file in the output directory (in the example data/documents).  
 
 ***
 
 #### EXAMPLE OF DIFFERENT USAGES OF ProduceMappingTable:  
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput`  
-{the system adds the extension _.tar.gz_}
+	The system adds the extension _.tar.gz_.  
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt myoutput.tar.gz`
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable ../work/test/crawler_result.txt ../work/output rdfnt`  
-{the output file name is a timestamp}
+	The output file name is a timestamp.  
 

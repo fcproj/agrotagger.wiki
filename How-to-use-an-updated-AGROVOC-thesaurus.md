@@ -23,7 +23,7 @@ The file should we saved with the extension _rdf.gz_ (so, it has to be compresse
 
 In case you are using AGROVOC in a language different from English, Spanish, French, Italian, and Portugese, you need to generate a mapping file to link an AGROVOC string to a URI. The mapping file is located in _data/vocabularies_ and its named _agrovocURILabelMappings.txt_. It is used by the Java application **ProduceMappingTable** to generate an RDF file as output, since MAUI generates only labels. The file provided in the package contains mappings for English, Spanish, French, Italian, and Portugese. To use another language, simply update this file or substitute it with a new one (it is important that the filename is _agrovocURILabelMappings.txt_). This file is a TAB separator file, where the first column is an AGROVOC URI, and the others are AGROVOC labels in different languages. As an example:  
 `http://aims.fao.org/aos/agrovoc/c_4788|methods|Metodi|Métodos|Método|Méthode|`
-`http://aims.fao.org/aos/agrovoc/c_2208|design|Progetto|Diseño|Design|Conception|`  
+`http://aims.fao.org/aos/agrovoc/c_2208|design|Progetto|Diseño|Design||`  
 You can add  another column, or create a new file (also with only two coumns: URI and label).
 
 

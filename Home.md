@@ -5,4 +5,4 @@ The output of the application is a _tar.gz_ file, stored in the output location 
   
 Information about Java sub-applications and examples of usage are available in the [Java Applications](https://github.com/agrisfao/agrotagger/wiki/Java-Applications) page.  
 
-The AgroTagger is entrirely based on AGROVOC. If you want to re-train MAUI or if you want to update AGROVOC, instructions are available in the [New Thesaurus](https://github.com/agrisfao/agrotagger/wiki/How-to-use-another-thesaurus) page.
+The AgroTagger is entrirely based on AGROVOC. If you want to re-train MAUI or if you want to update AGROVOC, instructions are available in the [New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus) page.

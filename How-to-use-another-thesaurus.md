@@ -16,7 +16,7 @@ About the SKOS file, it is a file containing only the following predicates: _rdf
 </rdf:Description>  
 <rdf:Description rdf:about="http://aims.fao.org/aos/agrovoc/c_24900">  
   <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>  
-</rdf:Description>`  
+</rdf:Description>  
   
 The file should we saved with the extension rdf.gz.
 

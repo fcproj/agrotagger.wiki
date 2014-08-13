@@ -51,8 +51,7 @@ Produce the output, an RDF N3 file in the output directory (in the example data/
 
 #### Example of different usages of MauiAutoTaggerKey:  
 - `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys my_agrovoc my_model`  
-The system expects to find "my_agrovoc.rdf.gz" in the data/vocabularies directory, and my_model in the root of the application, at the same level of the existing fao780 file.
-[New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus)
+The system expects to find _my_agrovoc.rdf.gz_ in the _data/vocabularies_ directory, and _my_model_ in the root of the application, at the same level of the existing _fao780_ file.
 
 
 ***

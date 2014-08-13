@@ -15,7 +15,7 @@ About the SKOS file, it is an RDF/XML file containing only the following predica
 `FILTER ((((?p = skos:prefLabel) && (lang(?o)="en") )) || ((?p = skos:altLabel) && (lang(?o)="en")) || (?p = skos:broader) || (?p = skos:related) || ((?p = rdf:type) && (?o = skos:Concept)) || (?p = skos:narrower))`  
 `}`  
   
-The file should we saved with the extension _rdf.gz_. You can place the file in _data/vocabularies_ directory.
+The file should we saved with the extension _rdf.gz_ (so, it has to be compressed using the _gzip _command). You can place the file in _data/vocabularies_ directory.
 
 
 ***

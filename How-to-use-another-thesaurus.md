@@ -18,7 +18,18 @@ About the SKOS file, it is a file containing only the following predicates: _rdf
  `<rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>  `  
 `</rdf:Description>  `  
   
-The file should we saved with the extension _rdf.gz_.
+The file should we saved with the extension _rdf.gz_. You can place the file in _data/vocabularies_ directory.
+
+
+***
+
+Now it is time to build a new model, in order to train MAUI and the AgroTagger to use the SKOS file you have provided. What you basically needs is:
+- A set of documents as _.txt_ files
+- For each document provided, a file _.key_ with the same name of the document must contain some keywords already generated for that file (probably, maually generated)
+- Run MAUI model builder  
+
+The Java code to run MAUI and the documentation are available on [Google Code](https://code.google.com/p/maui-indexer/).
+
 
 
 

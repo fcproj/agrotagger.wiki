@@ -27,7 +27,7 @@ It is important to run this application after the **DownloadFiles** ones, that g
 
 Mandatory:
 - data/stopwords: to use MAUI
-- data/vocabularies: vocabularies to use MAUI and mapping AGROVOC URIs to English strings
+- data/vocabularies: vocabularies to use MAUI and mapping AGROVOC URIs to strings
 - fao780 : MAUI model trained by 780 FAO bibliographic documents
 
 Optional:

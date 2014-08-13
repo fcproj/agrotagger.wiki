@@ -8,7 +8,8 @@ The package _org.fao.oekc.autotagger.main_ contains the three main applications 
 	2. the output directory without the ending slash (e.g. _data/documents_). The output directory will contain the output _tar.gz_ file. The application checks if this directory exists: if not, it creates the directory; if yes, it does NOT delete the content. This directory is alse used as temporary container for downloaded files and RDF generation. But, after the execution of **ProduceMappingTable**, only output _tar.gz_ files will be there.
 	3. the download mode; the mode "listURL" means that the source file contains a list of URLs, one per line; the mode "nutchOutput" means that the source file is the output file of a Nutch Crawler (you can see the two samples in _data/sources_). The application generates a mapping file _DOC_URL=DOC_NAME_, located in the same directory of the input text file (param. 1), with the same name and a suffix "_mapping". This file will be deleted after the execution of ProduceMappingTable.  
 
-- **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles** application (step 2), where there are downloaded files.
+- **MauiAutoTaggerKey**: Given the path with text files downloaded by **DownloadFiles**, it generates the _.key_ files with AGROVOC English keywords. Thus, the parameter should be the output directory of the **DownloadFiles** application (step 2), where there are downloaded files.  
+From v1.2.1, as optional parameters, the user can specify a new AGROVOC thesaurus and a model name. The thesaurus name must refer to a file in _/data/vocabularies_ called _AGROVOC_NAME.rdf.gz_. The model name refers to the file containing the MAUI model. If these two parameters are not specified, the system uses the default values "agrovoc_en" and "fao780". For more information about how to build a new model, please refer to [New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus).
 
 - **ProduceMappingTable**: this application reads the outputs of **MauiAutoTaggerKey** and generates an output file, which is a _tar.gz_ file of NTRIPLES RDF files. The application requires 3 mandatory command line parameters and one optional parameter:
 	1. input text file location (e.g. _data/sources/crawler_result.txt_), the same as **DownloadFiles** (step 1)  
@@ -45,6 +46,14 @@ Creates .key files but needs txt files downloaded by the previous application in
 
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
 Produce the output, an RDF N3 file in the output directory (in the example data/documents).  
+
+***
+
+#### Example of different usages of MauiAutoTaggerKey:  
+- `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents/docKeys my_agrovoc my_model`  
+The system expects to find "my_agrovoc.rdf.gz" in the data/vocabularies directory, and my_model in the root of the application, at the same level of the existing fao780 file.
+[New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus)
+
 
 ***
 

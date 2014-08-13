@@ -1,4 +1,4 @@
-The AgroTagger is used to work with AGROVOC and, especially, with the English version of the thesaurus (even if the package is already provided with a French and a Spanish version). If you want to update AGROVOC (for instance, because the thesaurus itself has been updated) and/or if you want to re-train MAUI, you need:
+The AgroTagger is used to work with AGROVOC and, especially, with the English version of the thesaurus (even if the package is already provided with a French and a Spanish versions). If you want to update AGROVOC (for instance, because the thesaurus itself has been updated) and/or if you want to re-train MAUI, you need:
 - the SKOS file of the new AGROVOC version, in RDF/XML serialization
 - the vocabulary model, build by MAUI during the training  
 

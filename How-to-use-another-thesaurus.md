@@ -2,6 +2,7 @@ Currently, the AgroTagger is used to work with AGROVOC and, especially, with the
 - the SKOS file of your vocabulary
 - the vocabulary model, build by MAUI during the training  
 
+Then, when you run the AgroTagger, you have to specify the usage of a new thesaurus with some command line parameters (see [Java Applications](https://github.com/agrisfao/agrotagger/wiki/Java-Applications) to learn more).
 
 ***
 

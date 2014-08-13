@@ -2,6 +2,9 @@ Currently, the AgroTagger is used to work with AGROVOC and, especially, with the
 - the SKOS file of your vocabulary
 - the vocabulary model, build by MAUI during the training  
 
+
+***
+
 About the SKOS file, it is a file containing only the following predicates: _rdf:Description_, _skos:prefLabel_, _skos:altLabel_, _rdf:type_, _skos:narrower_, _skos:broader_. SKOS-XL is not supported. As an example:  
   
 `<rdf:Description rdf:about="http://aims.fao.org/aos/agrovoc/c_24900">  `  
@@ -28,7 +31,7 @@ Now it is time to build a new model, in order to train MAUI and the AgroTagger t
 - For each document provided, a file _.key_ with the same name of the document must contain some keywords already generated for that file (probably, maually generated)
 - Run MAUI model builder  
 
-The Java code to run MAUI and the documentation are available on [Google Code](https://code.google.com/p/maui-indexer/).
+The Java code to run MAUI and the documentation are available on [Google Code](https://code.google.com/p/maui-indexer/). The generated model should be place at root level of the application (at the same position of the file _fao780_)
 
 
 

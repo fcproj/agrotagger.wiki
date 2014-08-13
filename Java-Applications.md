@@ -18,7 +18,7 @@ The package _org.fao.oekc.autotagger.main_ contains the three main applications 
   
 It is important to run this application after the **DownloadFiles** ones, that generate a mapping file _DOC_URL=DOC_NAME_. The application needs to find in the output directory the _.key_ files produced by MAUI in the application MauiAutoTaggerKey.  
  
-In order to generate triples, since MAUI returns labels, **ProduceMappingTable ** needs to read a mapping file that links AGROVOC URIs to labels. The mapping file is located in _data/vocabularies_ and its named _agrovocURILabelMappings.txt_. The file provided in the package contains mappings for English, Spanish, French, Italian, and Portugese. To use another language, please read [New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus).
+In order to generate triples, since MAUI returns labels, **ProduceMappingTable** needs to read a mapping file that links AGROVOC URIs to labels. The mapping file is located in _data/vocabularies_ and its named _agrovocURILabelMappings.txt_. The file provided in the package contains mappings for English, Spanish, French, Italian, and Portugese. To use another language, please read [New AGROVOC](https://github.com/agrisfao/agrotagger/wiki/How-to-use-an-updated-AGROVOC-thesaurus).
 
 ***
 

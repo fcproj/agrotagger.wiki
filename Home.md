@@ -3,4 +3,6 @@ Starting from a list of URLs of TXT, HTML or PDF documents, the application gene
 The application is composed of three Java sub-applications that need to be executed sequentially.
 The output of the application is a _tar.gz_ file, stored in the output location defined by the user as "output directory without the ending slash".  
   
-Information about Java sub-applications and examples of usage are available in the [Java Applications](https://github.com/agrisfao/agrotagger/wiki/Java-Applications) page.
+Information about Java sub-applications and examples of usage are available in the [Java Applications](https://github.com/agrisfao/agrotagger/wiki/Java-Applications) page.  
+
+Instructions to use another thesaurus are available in the [New Thesaurus](https://github.com/agrisfao/agrotagger/wiki/How-to-use-another-thesaurus) page.

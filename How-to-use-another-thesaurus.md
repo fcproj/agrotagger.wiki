@@ -6,7 +6,7 @@ Then, when you run the AgroTagger, you have to specify the usage of a new thesau
 
 ***
 
-About the SKOS file, it is an RDF/XML file containing only the following predicates: _rdf:Description_, _skos:prefLabel_, _skos:altLabel_, _rdf:type_, _skos:narrower_, _skos:broader_. SKOS-XL is not supported. As an example of query to extract it:  
+About the SKOS file, it is an RDF/XML file containing only the following predicates: _rdf:Description_, _skos:prefLabel_, _skos:altLabel_, _rdf:type_, _skos:narrower_, _skos:broader_. SKOS-XL is not supported. As an example of SPARQL query to extract it:  
   
 `PREFIX skos: <http://www.w3.org/2004/02/skos/core#>`  
 `construct {?s ?p ?o}`  

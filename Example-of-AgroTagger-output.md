@@ -27,3 +27,16 @@ As it is clear, since the _DownloadFiles_ was executed without the optional para
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_8504> .`  
 
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_5449> .`  
+
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_24026> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_5739> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_3032> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_33995> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_2807> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_15911> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_6662> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_15974> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_3131> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_2809> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/title> "Mythbusting 101: Organic Farming &gt; Conventional Agriculture | Science Sushi, Scientific American Blog Network" .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/description> " People believe a lot of things that we have little to no evidence for, like that vikings wore horned helmets or that you can see the ... " .`  

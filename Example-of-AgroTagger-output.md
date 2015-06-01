@@ -6,7 +6,7 @@ As an example of the AgroTagger output, we can consider the following NTRIPLE fi
   
 As it is clear, since the _DownloadFiles_ was executed without the optional parameter "extractTitles", the AgroTagger extracted not only AGROVOC URIs, but also titles and descriptions. This is the output:  
   
-`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/title> <http://semagrow.eu/rdf#CrawledDocument> .`
+`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://semagrow.eu/rdf#CrawledDocument> .`
   
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/title> "Word Pro - Hoshizaki.lwp" .`  
 
@@ -30,7 +30,7 @@ As it is clear, since the _DownloadFiles_ was executed without the optional para
 
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_5449> .`  
 
-`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/title> <http://semagrow.eu/rdf#CrawledDocument> .`  
+`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://semagrow.eu/rdf#CrawledDocument> .`  
   
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_24026> .`  
 

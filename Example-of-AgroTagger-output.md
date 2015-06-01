@@ -4,7 +4,7 @@ As an example of the AgroTagger output, we can consider the following NTRIPLE fi
 - `java org.fao.oekc.autotagger.main.MauiAutoTaggerKey data/documents`   
 - `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents rdfnt`  
   
-As it is clear, since the _DownloadFiles_ was executed without the optional parameter "extractTitles", the AgroTagger extracted not only AGROVOC URIs, but also titles and descriptions. This is the output:  
+As it is clear, since the _DownloadFiles_ was executed without setting the optional parameter "extractTitles" to FALSE, the AgroTagger extracted not only AGROVOC URIs, but also titles and descriptions. This is the output:  
   
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://semagrow.eu/rdf#CrawledDocument> .`
   

@@ -14,10 +14,6 @@ As it is clear, since the _DownloadFiles_ was executed without setting the optio
 
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_27496> .`  
 
-`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_12332> .`  
-
-`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_2724> .`  
-
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_331243> .`  
 
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_4268> .`  
@@ -25,10 +21,6 @@ As it is clear, since the _DownloadFiles_ was executed without setting the optio
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_7280> .`  
 
 `<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_3673> .`  
-
-`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_8504> .`  
-
-`<http://www.eje.cz/pdfs/eje/2008/04/01.pdf> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_5449> .`  
 
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://semagrow.eu/rdf#CrawledDocument> .`  
   
@@ -40,18 +32,20 @@ As it is clear, since the _DownloadFiles_ was executed without setting the optio
 
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_33995> .`  
 
-`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_2807> .`  
-
-`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_15911> .`  
-
-`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_6662> .`  
-
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_15974> .`  
 
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_3131> .`  
 
-`<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/subject> <http://aims.fao.org/aos/agrovoc/c_2809> .`  
-
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/title> "Mythbusting 101: Organic Farming &gt; Conventional Agriculture | Science Sushi, Scientific American Blog Network" .`  
 
 `<http://blogs.scientificamerican.com/science-sushi/2011/07/18/mythbusting-101-organic-farming-conventional-agriculture/> <http://purl.org/dc/terms/description> "People believe a lot of things that we have little to no evidence for, like that vikings wore horned helmets or that you can see the ... " .`  
+
+The AgroTagger can generate also a TXT file as output, including AGROVOC terms and not AGROVOC URIs. The user simply needs to run the thrid JAVA application as:
+
+- `java org.fao.oekc.autotagger.main.ProduceMappingTable data/sources/crawler_result.txt data/documents text`
+
+As an example of output:
+  
+`http://mywebsite/P1.txt=Accounts, Measurement, European Union, measure, urban areas, Rural development, agriculture, Employment, Accounting, Rural areas`  
+
+`http://mywebsite/P2.txt=Measurement, measure, markets, Poverty, FAO, Marketing, surveys, Capital, economics, youth` 
